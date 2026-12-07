@@ -97,11 +97,11 @@
   </g>
   <rect x="24" y="288" width="602" height="12" rx="3" fill="#232336"/>
   <g>
-    <rect x="24.0" y="288" width="364.1" height="12" fill="#f69e1d" rx="2"/>
-    <rect x="388.1" y="288" width="92.3" height="12" fill="#3572A5" rx="2"/>
+    <rect x="24.0" y="288" width="364.0" height="12" fill="#f69e1d" rx="2"/>
+    <rect x="388.0" y="288" width="92.3" height="12" fill="#3572A5" rx="2"/>
     <rect x="480.4" y="288" width="51.0" height="12" fill="#4F5D95" rx="2"/>
     <rect x="531.4" y="288" width="26.1" height="12" fill="#3178c6" rx="2"/>
-    <rect x="557.5" y="288" width="12.5" height="12" fill="#dbb284" rx="2"/>
+    <rect x="557.6" y="288" width="12.5" height="12" fill="#dbb284" rx="2"/>
     <rect x="570.1" y="288" width="9.5" height="12" fill="#f0c040" rx="2"/>
   </g>
   <g>
